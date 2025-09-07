@@ -1,0 +1,17 @@
+stages:
+  - build
+  - test
+
+build_car:
+  stage: build
+  script:
+    - mkdir build && echo "chassis" > build/car.txt
+  artifacts:
+    paths:
+      - build/
+
+test_car:
+  stage: test
+  script:
+    - ls build/         # build_car artifacts restored here
+    - grep "chassis" build/car.txt
