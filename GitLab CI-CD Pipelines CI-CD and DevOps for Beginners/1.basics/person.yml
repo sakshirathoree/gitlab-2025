@@ -1,0 +1,37 @@
+person:
+  name: sakshi
+  age: 25
+  is_married: false
+  hobbies:
+  - reading
+  - painting
+  - content creation
+  address:
+    street: "F-1403, Park Astra, Hinjewadi, phase1"
+    city: "Pune"
+    state: "IL"
+    zip: "411057"
+  friends:
+    - name: "Aish"
+      age: 25
+      city: "Coimbatore"
+    - name: "Zoe"
+      age: 25
+      city: "Hyderabad"
+
+
+# Why address is written as a mapping (dictionary)
+
+# An address has unique fields (street, city, state, zip).
+
+# Each field has a single value.
+
+# In YAML, when data is key–value pairs, we model it as a mapping (dictionary).
+
+# That’s why you wrote:
+
+# address:
+#   street: "F-1403, Park Astra, Hinjewadi, phase1"
+#   city: "Pune"
+#   state: "IL"
+#   zip: "411057"
